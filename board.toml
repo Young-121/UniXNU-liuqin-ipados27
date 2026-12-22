@@ -5,12 +5,12 @@ name = "liuqin"
 soc = "SM8475"
 soc_source = "sm8475"
 os_profile = "ipados-27.0.1-24A446"
-description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 8GB/256GB)"
+description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 8GB/512GB)"
 # Maps device package/ to tree/kits/sheng as required by build-sheng-source-storage.py.
 kit = "sheng"
 
 [userdata]
-# Measured on this 8 GB + 256 GB Xiaomi Pad 6 Pro (liuqin) on 2026-12-14, read-only over adb
+# Measured on this 8 GB + 512 GB Xiaomi Pad 6 Pro (liuqin) on 2026-12-14, read-only over adb
 # (no partition was written):
 #   logical-block-size = 4096
 #   blockdev --getsize64 /dev/block/sda35 = 241,556,238,336 bytes
@@ -214,7 +214,7 @@ kernel_args = [
   "offline-hid-home=1",
   "touch=4",
   "touch-hid=1",
-  "touch-fw=1",
+  "touch-fw=0",
   "buttons=1",
   "backlight=1",
   "cpufreq=4",
